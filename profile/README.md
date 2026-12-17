@@ -7,5 +7,5 @@ university courses into 8 semesters, from a first Python program to compilers
 and distributed systems. You take notes next to each lecture, and every
 discipline lists a few books and a project.
 
-You can use it at [lainbit.vercel.app](https://lainbit.vercel.app), and the code
+You can use it at [lainbit.vercel.app](https://lainbit.com), and the code
 is in [lainbit/lainbit](https://github.com/lainbit/lainbit).
